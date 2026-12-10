@@ -17,7 +17,7 @@ Detectors trained on CIFAKE (32×32 images, real vs. Stable Diffusion 1.4) achie
 - Member 1: Muhammad Adan Atif, TF2024AI052, GitHub: adanatif68.
 - Member 2: Muhammad Abdullah, F2024AI015, GitHub: Abdullah-12444
 - Member 3: Abdul Moqeet Butt, F2024AI042, GitHub: abdulmoqeetbutt
-- Member 4: [Name], [Roll No.], GitHub: @[username]
+- Member 4:  Muhammad Raheeq, F2024AI020, GitHub: Muhammad-Raheeq
 
 
 ## Repository Structure
