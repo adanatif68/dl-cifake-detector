@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1-score,Macro F1,Training time
+Baseline 1: Logistic Regression,0.6570,0.6581,0.6538,0.6559,0.6570,14.77 s
+Baseline 2: Simple CNN (3 conv blocks),0.9478,0.9359,0.9614,0.9485,0.9478,1.73 min
