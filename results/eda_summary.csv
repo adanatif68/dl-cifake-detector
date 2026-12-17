@@ -1,7 +1,0 @@
-Check,Result
-Dataset size,"120,000 images (100,000 train, 20,000 test)"
-Classes,"2 classes; train REAL 50,000 / FAKE 50,000; test REAL 10,000 / FAKE 10,000"
-Missing / unreadable,"0 unreadable files, 0 missing labels"
-Duplicates,"920 inside train, 38 inside test, 378 train-test overlaps, 0 conflicting labels; 1298 removed from train"
-Sample view,Grid of 8 samples (figures/02_sample_images.png)
-Input statistics,"Original size: 32x32 RGB (120,000); used as 32x32 RGB; range 0-255; mean REAL 120.69, FAKE 109.48"
