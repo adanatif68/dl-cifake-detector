@@ -1,0 +1,7 @@
+Variant,Clean F1,Train - val gap (points),"F1 lost, JPEG / blur (%)"
+A. Baseline CNN,0.9416,2.05,23.37
+"B. ResNet-50, no augmentation",0.9739,2.22,27.79
+C. Full model,0.9751,1.90,1.77
+"D. First version, no new regularisation",0.9745,1.76,1.66
+"E. Random weights, no transfer",0.9116,2.20,2.83
+F. Frozen backbone,0.9075,0.32,4.05
