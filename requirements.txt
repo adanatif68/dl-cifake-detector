@@ -1,9 +1,16 @@
-# Versions used for the Week 2 run (Google Colab, Tesla T4 GPU, Python 3.13)
-tensorflow==2.21.0
-tensorboard==2.21.0
+# Google Colab, Tesla T4 GPU, Python 3.13
+# Week 2 notebook ran with tensorflow 2.21.0, Weeks 3 and 4 with tensorflow 2.22.0
+tensorflow==2.22.0
+keras==3.15.1
+tensorboard
 scikit-learn==1.6.1
 numpy==2.4.6
 pandas==2.2.3
 matplotlib==3.10.0
 pillow==13.0.0
 kagglehub==1.0.3
+optuna==5.1.0
+notebook
+# only used to make the DDPM test images
+diffusers
+torch
