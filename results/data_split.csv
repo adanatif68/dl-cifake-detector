@@ -1,0 +1,4 @@
+Set,Images,Share (%),REAL,FAKE
+Training,83896,70.7,42500,41396
+Validation,14806,12.5,7500,7306
+Test,20000,16.8,10000,10000
